@@ -1,0 +1,5 @@
+*.npz filter=lfs diff=lfs merge=lfs -text
+Data/*.gz filter=lfs diff=lfs merge=lfs -text
+PKLs/*.pk filter=lfs diff=lfs merge=lfs -text
+assay_backbone/PKLs/*.pk filter=lfs diff=lfs merge=lfs -text
+*.pt filter=lfs diff=lfs merge=lfs -text

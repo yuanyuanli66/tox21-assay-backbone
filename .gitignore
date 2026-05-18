@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Local re-runs (bundled artifacts live under assay_backbone/)
+run_output/
+
+# Decompressed training table (regenerate with: gunzip -k Data/combined.txt.gz)
+Data/combined.txt
+
+# Editor / OS
+.DS_Store
+*~

@@ -1,0 +1,45 @@
+Third-Party Notices
+===================
+
+This deposit includes U.S. Government-authored material (see LICENSE) plus
+third-party open-source components used at runtime. Install versions appropriate
+for your environment; see requirements.txt and each project's license before
+redistribution.
+
+| Component        | Use in this deposit              | License (see upstream)   |
+|------------------|----------------------------------|--------------------------|
+| Python           | Runtime                          | PSF License              |
+| PyTorch          | Model training and inference     | BSD-style (PyTorch)      |
+| NumPy            | Arrays, NPZ I/O                  | BSD                      |
+| pandas           | Tabular data                     | BSD                      |
+| scikit-learn     | Metrics; optional t-SNE plots    | BSD                      |
+| matplotlib       | Optional embedding plots         | PSF-based                |
+| umap-learn       | Optional UMAP plots              | BSD                      |
+
+Data included in this deposit
+-----------------------------
+
+- `Data/combined.txt.gz` — Tox21 replicate-level dose–response table (gzip for
+  distribution). Decompress to `combined.txt` before running `model.py` (see
+  README). If you obtained this table from EPA CompTox, NIH Tox21, or another
+  provider, comply with that provider's terms when redistributing or combining
+  with other datasets.
+- `Data/tox21_metadata_TableS1.txt` — protocol metadata reference (not read by
+  `model.py`).
+
+Artifacts intentionally omitted
+-------------------------------
+
+- `foundation_model.pt` — full-QC backbone (Phase 5). Not included in this
+  bundle; only the split-trained `assay_backbone_best.pt` and cls teacher NPZ
+  are provided. Re-run `model.py` without `--skip-probe-phases` if you need
+  Phase 5 outputs.
+- Full `assay_cls_agg_full.pkl` — replaced by
+  `assay_backbone/embeddings/assay_cls_agg_full_cls_only_f16.npz` (cls-only,
+  float16).
+
+Non-government material
+-----------------------
+
+None identified. Update this section if any portion of the repository was
+authored outside U.S. Government official duties.

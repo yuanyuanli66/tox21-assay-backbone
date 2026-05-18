@@ -1,0 +1,9 @@
+# Core (training and inference)
+torch>=2.0
+pandas>=1.5
+numpy>=1.23
+scikit-learn>=1.2
+
+# Required for --embedding-cc2-viz (reference training command)
+matplotlib>=3.7
+umap-learn>=0.5

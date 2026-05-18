@@ -1,0 +1,62 @@
+U.S. Government Work — Public Domain
+
+Copyright status
+----------------
+
+This repository contains software, model weights, and documentation prepared
+as part of official duties of the U.S. Government (or otherwise within the
+scope of U.S. Government rights).
+
+Pursuant to 17 U.S.C. § 105, works of the U.S. Government are not entitled
+to domestic copyright protection in the United States. To the extent this
+material is subject to copyright, the U.S. Government waives domestic
+copyright and associated rights and dedicates its contributions to the
+worldwide public domain.
+
+You may copy, modify, distribute, and perform the work, even for commercial
+purposes, without asking permission, except as noted below under "Limitations
+and third parties."
+
+No warranty
+-----------
+
+This material is provided "AS IS" without warranty of any kind, either
+expressed or implied, including but not limited to the warranties of
+merchantability, fitness for a particular purpose, and noninfringement. The
+U.S. Government shall not be held liable for any improper or incorrect use
+of the material. Use of trade names or commercial products does not constitute
+endorsement or recommendation by the U.S. Government.
+
+Limitations and third parties
+-----------------------------
+
+1. Third-party software. Dependencies (for example PyTorch, NumPy, pandas,
+   scikit-learn, and optional UMAP/matplotlib) are licensed under their own
+   terms. See NOTICE for attribution and license references.
+
+2. Third-party data. Input tables derived from Tox21, PubChem, EPA CompTox,
+   or other sources may be subject to separate terms, attribution requirements,
+   or redistribution restrictions. Users are responsible for complying with the
+   original data providers' policies when obtaining or redistributing those
+   data outside this deposit.
+
+3. Non-government contributions. If any portion of this repository was authored
+   by a non-federal party (contractor, collaborator, or grantee), that portion
+   may not be in the public domain. Such material should be identified in
+   NOTICE or in file headers and is used under the terms stated there.
+
+4. Trademarks. This license does not grant permission to use the names, logos,
+   or trademarks of the U.S. Government or any agency.
+
+Attribution
+-----------
+
+Attribution is not legally required for U.S. Government works in the public
+domain, but is appreciated for reproducibility. Please cite the accompanying
+manuscript and acknowledge the Tox21 program and relevant agencies when
+publishing work that uses this material.
+
+Citation
+--------
+
+See README.md (Citation section) for manuscript and Tox21 program references.
